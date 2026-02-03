@@ -1,0 +1,44 @@
+header img{
+    height: 100px;
+}
+header{
+    text-align: center ;
+}
+nav{
+    padding: 10px;
+}
+nav a{
+    text-decoration: none;
+    color: gray;
+    padding: 5px 15px;
+    font-size: 20px;
+    &:hover{
+        color: black;
+    }
+}
+nav a:hover{
+    color: black;
+}
+nav a{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width:200px;
+    padding: 5px 15px;
+    text-decoration: none;
+    color: black;
+    border-radius: 0px 20px 0px 20px;
+    transition: 1s;
+}
+nav a:hover{
+    color: chartreuse;
+    background-color: black;
+    border-radius: 10px 10px;
+    box-shadow: 3px 3px 3px;
+    transition: 1s;
+}
+header{
+    background-color: darkseagreen;
+    color: darkgreen;
+    justify-content: space-between;
+    padding: 20px;
+    box-shadow: 5px 5px 5px;
+}
